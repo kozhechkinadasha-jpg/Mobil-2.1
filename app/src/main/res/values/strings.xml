@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Kozhechkina Daria Andreevna</string>
+    <string name="student_data">Данные о животном:</string>
+    <string name="greeting">Добро пожаловать в зоопарк!</string>
+    <string name="hint_fio">Кличка животного</string>
+    <string name="hint_group">Вольер / среда обитания</string>
+    <string name="hint_age">Возраст (лет)</string>
+    <string name="hint_subject">Вид корма</string>
+    <string name="hint_day">День кормления</string>
+    <string name="hint_time">Время кормления</string>
+    <string name="hint_comment">Комментарий смотрителю</string>
+    <string name="button_confirm">Подтвердить</string>
+    <string name="button_ok">OK</string>
+    <string name="visit_info">Расписание кормления:</string>
+    <string name="toast_success">Расписание кормления успешно передано</string>
+    <string name="fio">Кличка:</string>
+    <string name="group">Вольер:</string>
+    <string name="age">Возраст:</string>
+    <string name="visit_info_format">Корм: %1$s\nДень: %2$s\nВремя: %3$s\nКомментарий: %4$s</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="light_background">#F1F8E9</color>
+    <color name="light_button">#558B2F</color>
+    <color name="light_text">#33691E</color>
+    <color name="light_text_hint">#7CB342</color>
+    <color name="light_button_text">#FFFFFF</color>
+
+    <color name="dark_background">#1B2E0F</color>
+    <color name="dark_button">#7CB342</color>
+    <color name="dark_text">#E8F5E9</color>
+    <color name="dark_text_hint">#A5D6A7</color>
+    <color name="dark_button_text">#1B2E0F</color>
+</resources>

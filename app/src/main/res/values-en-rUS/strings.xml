@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kozhechkina Daria Andreevna</string>
+    <string name="student_data">Animal data:</string>
+    <string name="toast_success">The feeding schedule was successfully transferred</string>
+    <string name="fio">Name:</string>
+    <string name="hint_age">Age (years)</string>
+    <string name="hint_subject">Feed type</string>
+    <string name="greeting">Welcome to the zoo!</string>
+    <string name="hint_fio">Animal name</string>
+    <string name="hint_group">Enclosure / habitat</string>
+    <string name="hint_day">Feeding day</string>
+    <string name="hint_time">Feeding time</string>
+    <string name="hint_comment">Keeper comment</string>
+    <string name="button_confirm">Confirm</string>
+    <string name="button_ok">OK</string>
+    <string name="visit_info">Feeding schedule:</string>
+    <string name="group">Enclosure:</string>
+    <string name="age">Age:</string>
+    <string name="visit_info_format">Feed: %1$s\nDay: %2$s\nTime: %3$s\nComment: %4$s</string>
+</resources>
